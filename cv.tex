@@ -1,0 +1,79 @@
+% Szablon CV wygenerowany przy wsparciu modelu AI (Gemini) na potrzeby listy 7 z PWI.
+% Wklad wlasny: dostosowanie ukladu sekcji, marginesow oraz uzupelnienie wszystkich danych merytorycznych.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% Usuniecie numeracji stron (CV ma 1 strone)
+\pagestyle{empty}
+
+% Styl naglowkow sekcji z linia pod spodem
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+
+% Ciasniejsze listy punktowane
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.5em}
+
+\begin{document}
+
+% --- NAGLOWEK Z DANYMI ---
+\begin{center}
+    {\LARGE \textbf{Jan Kowalski}} \\[4pt]
+    Wrocław \quad|\quad tel.: +48 123 456 789 \quad|\quad e-mail: \href{mailto:jan.kowalski@example.com}{jan.kowalski@example.com} \\
+    GitHub: \href{https://github.com/twoj-login}{github.com/twoj-login} \quad|\quad LinkedIn: \href{https://linkedin.com/in/twoj-profil}{linkedin.com/in/twoj-profil}
+\end{center}
+
+% --- PODSUMOWANIE ---
+\section{Profil zawodowy}
+Student pierwszego roku informatyki na Uniwersytecie Wrocławskim, zainteresowany programowaniem systemowym, administracją systemami Linux oraz tworzeniem aplikacji webowych. Szukam pierwszego stażu lub praktyk wakacyjnych, gdzie będę mógł rozwijać umiejętności praktyczne w pracy zespołowej.
+
+% --- WYKSZTALCENIE ---
+\section{Wykształcenie}
+\textbf{Uniwersytet Wrocławski} \hfill \textit{październik 2026 -- obecnie} \\
+Kierunek: Informatyka, studia stacjonarne I stopnia (inżynierskie / licencjackie)
+
+\vspace{4pt}
+\textbf{Liceum Ogólnokształcące nr X we Wrocławiu} \hfill \textit{wrzesień 2022 -- maj 2026} \\
+Profil matematyczno-fizyczno-informatyczny
+
+% --- DOSWIADCZENIE / PROJEKTY ---
+\section{Projekty i doświadczenie}
+\textbf{Narzędzia automatyzacji w środowisku Linux (Bash / Git)} \hfill \textit{2026}
+\begin{itemize}
+    \item Tworzenie skryptów powłoki do przetwarzania danych tekstowych i automatyzacji kopii zapasowych.
+    \item Zarządzanie historią projektów w systemie Git (praca na gałęziach, \texttt{rebase}, \texttt{cherry-pick}).
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Własny projekt programistyczny (np. gra w Pythonie / strona WWW)} \hfill \textit{2025 -- 2026}
+\begin{itemize}
+    \item Zaprojektowanie i implementacja aplikacji od podstaw z wykorzystaniem kontroli wersji.
+    \item Krótki opis użytych technologii i głównej funkcjonalności projektu.
+\end{itemize}
+
+% --- UMIEJETNOSCI ---
+\section{Umiejętności}
+\begin{itemize}
+    \item \textbf{Języki programowania:} C, Python, podstawy OCaml i Bash
+    \item \textbf{Narzędzia i systemy:} Linux (Ubuntu), Git, GitHub, \LaTeX, edytory CLI
+    \item \textbf{Języki obce:} język angielski -- poziom B2 (swobodne czytanie dokumentacji technicznej), język polski -- ojczysty
+\end{itemize}
+
+% --- ZAINTERESOWANIA ---
+\section{Zainteresowania}
+Systemy operacyjne open-source, algorytmika, bezpieczeństwo sieciowe, literatura science-fiction, bieganie.
+
+% --- KLAUZULA RODO (standard w polskich CV) ---
+\vfill
+\begin{center}
+    \footnotesize \textit{Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO).}
+\end{center}
+
+\end{document}
